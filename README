@@ -1,0 +1,162 @@
+# 🧠 Emotion Prediction Using Deep Learning
+
+A Deep Learning-based Natural Language Processing (NLP) application that analyzes textual input and predicts the associated emotion using trained neural network architectures. The project includes model comparison, text preprocessing, and a web-based interface powered by FastAPI.
+
+
+## 📌 Overview
+
+**Emotion Prediction Using Deep Learning** is a Natural Language Processing (NLP) project designed to identify emotions expressed in textual data using neural network architectures.
+
+The project explores five different deep learning models, compares their performance, and integrates a trained model into a web application using **FastAPI**.
+
+It combines deep learning, NLP preprocessing, model evaluation, and backend integration to build an end-to-end machine learning application.
+
+## ✨ Features
+
+| Feature | Description |
+|---|---|
+| 📝 Text Analysis | Accepts textual input for emotion prediction |
+| 🧠 Deep Learning | Implements five neural network architectures |
+| ⚖️ Model Comparison | Evaluates and compares different architectures |
+| 🔤 NLP Processing | Text preprocessing and tokenization |
+| ⚡ FastAPI | Backend API for model inference |
+| 🌐 Web Interface | Interactive HTML, CSS and JavaScript frontend |
+| 💾 Model Persistence | Saves trained model and tokenizer |
+| 🎯 Prediction | Displays predicted emotion through the interface |
+
+## 🧪 Deep Learning Models
+
+Five neural network architectures are explored for emotion classification.
+
+| No. | Architecture | Description |
+|---|---|---|
+| 1 | RNN | Recurrent Neural Network |
+| 2 | LSTM | Long Short-Term Memory |
+| 3 | GRU | Gated Recurrent Unit |
+| 4 | BiGRU | Bidirectional Gated Recurrent Unit |
+| 5 | [Your fifth model] | Add architecture name |
+
+### 📊 Model Performance Comparison
+
+The architectures are compared using standard classification metrics.
+
+| Model | Accuracy | Precision | Recall | F1-Score |
+|---|---|---|---|---|
+| RNN | Add result | Add result | Add result | Add result |
+| LSTM | Add result | Add result | Add result | Add result |
+| GRU | Add result | Add result | Add result | Add result |
+| BiGRU | Add result | Add result | Add result | Add result |
+| Fifth Model | Add result | Add result | Add result | Add result |
+
+*Replace placeholders with actual experimental results from your notebook.*
+
+<details>
+<summary><b>📈 Evaluation Metrics – Click to expand</b></summary>
+
+- **Accuracy:** Measures the proportion of correctly classified predictions.
+- **Precision:** Measures how many predicted positive classifications are correct.
+- **Recall:** Measures how many actual positive classifications are identified.
+- **F1-Score:** Harmonic mean of precision and recall.
+- **Confusion Matrix:** Visualizes correct and incorrect classifications across classes.
+
+</details>
+
+## 🏗️ System Architecture
+
+The application follows an end-to-end prediction pipeline.
+
+```mermaid
+flowchart TD
+    A["User Input"] --> B["HTML / CSS / JavaScript"]
+    B --> C["FastAPI Backend"]
+    C --> D["Text Preprocessing"]
+    D --> E["Saved Tokenizer"]
+    E --> F["BiGRU Model"]
+    F --> G["Emotion Prediction"]
+    G --> H["Frontend Result"]
+```
+
+### 🔄 Workflow
+
+1. User enters text into the web application.
+2. Frontend sends the text to the FastAPI backend.
+3. Backend preprocesses the input.
+4. Saved tokenizer converts text into numerical sequences.
+5. Trained BiGRU model performs inference.
+6. Predicted emotion is returned to the frontend.
+7. Result is displayed to the user.
+
+## 🛠️ Tech Stack
+
+| Category | Technologies |
+|---|---|
+| Language | Python |
+| Deep Learning | TensorFlow, Keras |
+| NLP | Text Preprocessing, Tokenization |
+| Backend | FastAPI |
+| Frontend | HTML, CSS, JavaScript |
+| Model Storage | Keras, Pickle |
+| Development | Jupyter Notebook, VS Code |
+| Version Control | Git, GitHub |
+
+## 📂 Project Structure
+
+```text
+Emotion-Prediction/
+│
+├── Artifacts/
+│   ├── BiGRU_Model.keras
+│   └── tokenizer.pkl
+│
+├── static/
+│   ├── index.html
+│   ├── style.css
+│   └── script.js
+│
+├── final_clean.ipynb
+├── main.py
+├── requirements.txt
+├── runtime.txt
+├── README.md
+└── .gitignore
+```
+
+## 📡 API Documentation
+
+The backend is developed using FastAPI.
+
+Swagger UI provides an interactive interface to explore and test available API endpoints.
+
+🔗 Local API Documentation: `http://127.0.0.1:8000/docs`
+
+## 🖥️ Application Preview
+
+Add screenshots of your running application below.
+
+| Application Interface | Prediction Output |
+|---|---|
+| Add frontend screenshot | Add prediction screenshot |
+
+## 💾 Saved Model Artifacts
+
+The project contains the following saved artifacts:
+
+| File | Purpose |
+|---|---|
+| `BiGRU_Model.keras` | Trained Bidirectional GRU model |
+| `tokenizer.pkl` | Saved tokenizer for input text processing |
+
+## 🔮 Future Enhancements
+
+- Experiment with Transformer-based models such as BERT.
+- Improve classification performance through hyperparameter tuning.
+- Expand the training dataset.
+- Deploy the application on a cloud platform.
+- Implement model monitoring and logging.
+- Improve the user interface and prediction experience.
+
+## 👩‍💻 Author
+
+**Mayuri Aute**
+
+AI & Machine Learning Engineering Student
