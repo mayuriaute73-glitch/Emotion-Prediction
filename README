@@ -1,99 +1,117 @@
+# Emotion-Prediction
+
 # 🧠 Emotion Prediction Using Deep Learning
 
-A Deep Learning-based Natural Language Processing (NLP) application that analyzes textual input and predicts the associated emotion using trained neural network architectures. The project includes model comparison, text preprocessing, and a web-based interface powered by FastAPI.
+## 📌 Project Overview
 
+Emotion Prediction is a Deep Learning-based Natural Language Processing (NLP) application that predicts emotions from user-provided text.
 
-## 📌 Overview
+The project uses five different Deep Learning architectures — **RNN, LSTM, GRU, BiGRU, and BiLSTM** — to perform emotion classification and compare their performance.
 
-**Emotion Prediction Using Deep Learning** is a Natural Language Processing (NLP) project designed to identify emotions expressed in textual data using neural network architectures.
+A web-based application is developed using **FastAPI** for backend integration and **HTML, CSS, and JavaScript** for the frontend.
 
-The project explores five different deep learning models, compares their performance, and integrates a trained model into a web application using **FastAPI**.
+The application uses a trained **Bidirectional GRU (BiGRU)** model to predict the emotion associated with the given text.
 
-It combines deep learning, NLP preprocessing, model evaluation, and backend integration to build an end-to-end machine learning application.
+The model classifies text into six emotion categories: sadness, joy, love, anger, fear, and surprise.
 
-## ✨ Features
+## 🎯 Objectives
 
-| Feature | Description |
-|---|---|
-| 📝 Text Analysis | Accepts textual input for emotion prediction |
-| 🧠 Deep Learning | Implements five neural network architectures |
-| ⚖️ Model Comparison | Evaluates and compares different architectures |
-| 🔤 NLP Processing | Text preprocessing and tokenization |
-| ⚡ FastAPI | Backend API for model inference |
-| 🌐 Web Interface | Interactive HTML, CSS and JavaScript frontend |
-| 💾 Model Persistence | Saves trained model and tokenizer |
-| 🎯 Prediction | Displays predicted emotion through the interface |
+- To develop a Deep Learning-based emotion classification system.
+- To understand and implement different Recurrent Neural Network architectures.
+- To perform text preprocessing and tokenization for NLP tasks.
+- To compare five Deep Learning models using classification metrics.
+- To evaluate model performance using accuracy, precision, recall, F1-score, and confusion matrix.
+- To integrate a trained Deep Learning model with FastAPI.
+- To develop an interactive web application for real-time emotion prediction.
 
-## 🧪 Deep Learning Models
+## 🛠️ Technologies Used
 
-Five neural network architectures are explored for emotion classification.
+- **Programming Language:** Python
+- **Data Manipulation:** Pandas, NumPy
+- **Data Visualization:** Matplotlib, Seaborn
+- **Deep Learning:** TensorFlow, Keras
+- **NLP:** Hugging Face Datasets, Keras Tokenizer
+- **Machine Learning Utilities:** Scikit-learn
+- **Backend:** FastAPI
+- **Frontend:** HTML, CSS, JavaScript
+- **Model Serialization:** Keras, Pickle
+- **Development Environment:** Jupyter Notebook, VS Code
+- **Version Control:** Git, GitHub
 
-| No. | Architecture | Description |
-|---|---|---|
-| 1 | RNN | Recurrent Neural Network |
-| 2 | LSTM | Long Short-Term Memory |
-| 3 | GRU | Gated Recurrent Unit |
-| 4 | BiGRU | Bidirectional Gated Recurrent Unit |
-| 5 | BiLSTM | Bidirectional long short-term memory |
+## 🧠 Deep Learning Models
 
-### 📊 Model Performance Comparison
+The project implements and compares five neural network architectures for emotion classification.
 
-The architectures are compared using standard classification metrics.
+1. **Simple RNN (Recurrent Neural Network)**
+
+   A recurrent neural network that processes sequential text data and learns patterns from previous inputs.
+
+2. **LSTM (Long Short-Term Memory)**
+
+   An advanced RNN architecture designed to learn long-term dependencies and reduce the vanishing gradient problem.
+
+3. **GRU (Gated Recurrent Unit)**
+
+   A gated recurrent architecture that captures sequential information using update and reset gates.
+
+4. **BiGRU (Bidirectional Gated Recurrent Unit)**
+
+   Processes text sequences in both forward and backward directions to capture contextual information from both sides.
+
+5. **BiLSTM (Bidirectional Long Short-Term Memory)**
+
+   Uses bidirectional LSTM layers to learn long-term contextual dependencies from both directions of a text sequence.
+
+### Model Performance Comparison
+
+The five architectures are evaluated using standard classification metrics.
 
 | Model | Accuracy | Precision | Recall | F1-Score |
-|---|---|---|---|---|
-| RNN | 17.15 | 27.42 | 17.15 | 18.21 |
-| LSTM | 88.05 | 88.97 | 88.05 | 88.29 |
-| GRU | 31.95 | 23.76 | 31.95 | 21.20 |
-| BiGRU | 92.10 | 92.99 | 92.10 | 92.30 |
-| BiLSTM | 91.60 | 92.61 | 91.60 | 91.86 |
+|---|---:|---:|---:|---:|
+| RNN | 17.15% | 27.42% | 17.15% | 18.21% |
+| LSTM | 88.05% | 88.97% | 88.05% | 88.29% |
+| GRU | 31.95% | 23.76% | 31.95% | 21.20% |
+| BiGRU | 92.10% | 92.99% | 92.10% | 92.30% |
+| BiLSTM | 91.60% | 92.61% | 91.60% | 91.86% |
 
-
+**Evaluation Metrics:**
 
 - **Accuracy:** Measures the proportion of correctly classified predictions.
-- **Precision:** Measures how many predicted positive classifications are correct.
-- **Recall:** Measures how many actual positive classifications are identified.
+- **Precision:** Measures the proportion of correct positive predictions.
+- **Recall:** Measures how many actual positive instances are correctly identified.
 - **F1-Score:** Harmonic mean of precision and recall.
-- **Confusion Matrix:** Visualizes correct and incorrect classifications across classes.
+- **Confusion Matrix:** Visualizes correct and incorrect classifications across emotion categories.
 
+*Note: The reported precision, recall, and F1-score values are reproduced from the project's evaluation results.*
 
-## 🏗️ System Architecture
+## 📊 Dataset
 
-The application follows an end-to-end prediction pipeline.
+The project uses the **Emotion Dataset** from Hugging Face.
 
-```mermaid
-flowchart TD
-    A["User Input"] --> B["HTML / CSS / JavaScript"]
-    B --> C["FastAPI Backend"]
-    C --> D["Text Preprocessing"]
-    D --> E["Saved Tokenizer"]
-    E --> F["BiGRU Model"]
-    F --> G["Emotion Prediction"]
-    G --> H["Frontend Result"]
-```
+**Dataset:** `dair-ai/emotion`
 
-### 🔄 Workflow
+The dataset contains text samples categorized into six emotion classes:
 
-1. User enters text into the web application.
-2. Frontend sends the text to the FastAPI backend.
-3. Backend preprocesses the input.
-4. Saved tokenizer converts text into numerical sequences.
-5. Trained BiGRU model performs inference.
-6. Predicted emotion is returned to the frontend.
-7. Result is displayed to the user.
+1. Sadness
+2. Joy
+3. Love
+4. Anger
+5. Fear
+6. Surprise
 
-## 🛠️ Tech Stack
+The dataset is used for training and evaluating the Deep Learning models.
 
-| Category | Technologies |
-|---|---|
-| Language | Python |
-| Deep Learning | TensorFlow, Keras |
-| NLP | Text Preprocessing, Tokenization |
-| Backend | FastAPI |
-| Frontend | HTML, CSS, JavaScript |
-| Model Storage | Keras, Pickle |
-| Development | Jupyter Notebook, VS Code |
-| Version Control | Git, GitHub |
+## ⚙️ Text Preprocessing
+
+The following preprocessing steps are performed:
+
+1. Load the emotion dataset.
+2. Separate text samples and emotion labels.
+3. Initialize and fit the Keras Tokenizer.
+4. Convert text into numerical sequences.
+5. Apply padding and truncation to maintain a fixed sequence length.
+6. Prepare labels for multiclass classification.
+7. Calculate class weights to handle class imbalance during training.
 
 ## 📂 Project Structure
 
@@ -117,36 +135,115 @@ Emotion-Prediction/
 └── .gitignore
 ```
 
-## 📡 API Documentation
+### File Description
 
-The backend is developed using FastAPI.
+- `final_clean.ipynb` – Notebook containing data preprocessing, model building, training, and evaluation of five architectures.
+- `main.py` – Main FastAPI application for emotion prediction.
+- `BiGRU_Model.keras` – Saved trained Bidirectional GRU model.
+- `tokenizer.pkl` – Saved tokenizer used to preprocess input text.
+- `index.html` – Frontend structure of the application.
+- `style.css` – Styling of the web interface.
+- `script.js` – Frontend interaction and API communication.
+- `requirements.txt` – Required Python libraries.
+- `runtime.txt` – Python runtime configuration.
+- `.gitignore` – Files excluded from Git tracking.
 
-Swagger UI provides an interactive interface to explore and test available API endpoints.
+## ⚙️ Installation and Setup
 
-🔗 Local API Documentation: `http://127.0.0.1:8000/docs`
+### 1. Clone the Repository
 
-## 🖥️ Application Preview
+```bash
+git clone https://github.com/mayuriaute73-glitch/Emotion-Prediction.git
+```
 
-Add screenshots of your running application below.
+### 2. Navigate to the Project Directory
 
-| Application Interface | Prediction Output |
-|---|---|
-| Add frontend screenshot | Add prediction screenshot |
+```bash
+cd Emotion-Prediction
+```
 
-## 💾 Saved Model Artifacts
+### 3. Create a Virtual Environment (Optional)
 
-The project contains the following saved artifacts:
+```bash
+python -m venv venv
+```
 
-| File | Purpose |
-|---|---|
-| `BiGRU_Model.keras` | Trained Bidirectional GRU model |
-| `tokenizer.pkl` | Saved tokenizer for input text processing |
+Activate it on Windows:
+
+```bash
+venv\Scripts\activate
+```
+
+### 4. Install Dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the FastAPI Application
+
+```bash
+uvicorn main:app --reload
+```
+
+Open the following URL in your browser:
+
+```text
+http://127.0.0.1:8000
+```
+
+### 6. Access API Documentation
+
+FastAPI provides interactive Swagger documentation:
+
+```text
+http://127.0.0.1:8000/docs
+```
+
+## 🚀 Application Workflow
+
+```text
+       User Input
+           |
+           v
+    HTML / CSS / JavaScript
+           |
+           v
+      FastAPI Backend
+           |
+           v
+     Text Preprocessing
+           |
+           v
+    Saved Keras Tokenizer
+           |
+           v
+      BiGRU Model
+           |
+           v
+    Emotion Prediction
+           |
+           v
+     Display Result
+```
+
+## 💡 Key Features
+
+- Emotion classification from user-provided text.
+- Implementation of five Deep Learning architectures.
+- Comparative evaluation of different neural network models.
+- Text preprocessing and tokenization.
+- Bidirectional GRU model for emotion prediction.
+- Saved model and tokenizer for inference.
+- FastAPI-based backend integration.
+- Interactive HTML, CSS, and JavaScript frontend.
+- Real-time prediction through the web application.
 
 ## 🔮 Future Enhancements
 
-- Experiment with Transformer-based models such as BERT.
-- Improve classification performance through hyperparameter tuning.
-- Expand the training dataset.
+- Experiment with Transformer-based architectures such as BERT.
+- Improve model performance through hyperparameter tuning.
+- Explore additional NLP preprocessing techniques.
 - Deploy the application on a cloud platform.
 - Implement model monitoring and logging.
 - Improve the user interface and prediction experience.
@@ -155,4 +252,12 @@ The project contains the following saved artifacts:
 
 **Mayuri Aute**
 
-AI & Machine Learning Engineering Student
+B.E. – Artificial Intelligence and Machine Learning
+
+GitHub: [mayuriaute73-glitch](https://github.com/mayuriaute73-glitch)
+
+---
+
+⭐ If you find this project interesting, feel free to explore the repository and share your feedback!
+
+**Thank you for visiting my project!**
