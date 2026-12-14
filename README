@@ -34,7 +34,7 @@ Five neural network architectures are explored for emotion classification.
 | 2 | LSTM | Long Short-Term Memory |
 | 3 | GRU | Gated Recurrent Unit |
 | 4 | BiGRU | Bidirectional Gated Recurrent Unit |
-| 5 | [Your fifth model] | Add architecture name |
+| 5 | BiLSTM | Bidirectional long short-term memory |
 
 ### 📊 Model Performance Comparison
 
@@ -42,16 +42,13 @@ The architectures are compared using standard classification metrics.
 
 | Model | Accuracy | Precision | Recall | F1-Score |
 |---|---|---|---|---|
-| RNN | Add result | Add result | Add result | Add result |
-| LSTM | Add result | Add result | Add result | Add result |
-| GRU | Add result | Add result | Add result | Add result |
-| BiGRU | Add result | Add result | Add result | Add result |
-| Fifth Model | Add result | Add result | Add result | Add result |
+| RNN | 17.15 | 27.42 | 17.15 | 18.21 |
+| LSTM | 88.05 | 88.97 | 88.05 | 88.29 |
+| GRU | 31.95 | 23.76 | 31.95 | 21.20 |
+| BiGRU | 92.10 | 92.99 | 92.10 | 92.30 |
+| BiLSTM | 91.60 | 92.61 | 91.60 | 91.86 |
 
-*Replace placeholders with actual experimental results from your notebook.*
 
-<details>
-<summary><b>📈 Evaluation Metrics – Click to expand</b></summary>
 
 - **Accuracy:** Measures the proportion of correctly classified predictions.
 - **Precision:** Measures how many predicted positive classifications are correct.
@@ -59,7 +56,6 @@ The architectures are compared using standard classification metrics.
 - **F1-Score:** Harmonic mean of precision and recall.
 - **Confusion Matrix:** Visualizes correct and incorrect classifications across classes.
 
-</details>
 
 ## 🏗️ System Architecture
 
